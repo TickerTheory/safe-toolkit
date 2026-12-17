@@ -1,0 +1,7 @@
+{
+  "name": "safe-toolkit",
+  "version": "0.1.0",
+  "description": "Our own safe tools for Claude: watch a YouTube video, check what we already reviewed, and direct better videos.",
+  "author": { "name": "TickerTheory" },
+  "skills": "./skills/"
+}

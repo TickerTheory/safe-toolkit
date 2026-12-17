@@ -1,0 +1,14 @@
+{
+  "name": "tickertheory",
+  "description": "TickerTheory's own private tools for Claude.",
+  "owner": {
+    "name": "TickerTheory"
+  },
+  "plugins": [
+    {
+      "name": "safe-toolkit",
+      "source": "./",
+      "description": "Our own safe tools for Claude, built and checked here."
+    }
+  ]
+}
